@@ -10,9 +10,9 @@ const features = [
         icon: <Leaf size={22} />,
         stat: "100% Fresh",
         statLabel: "Quality guaranteed",
-        accent: "#16a34a",
-        iconBg: "#f0fdf4",
-        iconBorder: "#bbf7d0",
+        accent: "#0f766e",
+        iconBg: "#f0fdfa",
+        iconBorder: "#99f6e4",
     },
     {
         id: 2,
@@ -21,7 +21,7 @@ const features = [
         icon: <BadgeDollarSign size={22} />,
         stat: "20–30% Off",
         statLabel: "vs market price",
-        accent: "#d97706",
+        accent: "#b45309",
         iconBg: "#fffbeb",
         iconBorder: "#fde68a",
     },
@@ -32,7 +32,7 @@ const features = [
         icon: <Truck size={22} />,
         stat: "Same Day",
         statLabel: "Delivery in Dehradun",
-        accent: "#0891b2",
+        accent: "#0e7490",
         iconBg: "#ecfeff",
         iconBorder: "#a5f3fc",
     },
@@ -43,9 +43,9 @@ const features = [
         icon: <Users size={22} />,
         stat: "500+ Families",
         statLabel: "Since 2010",
-        accent: "#7c3aed",
-        iconBg: "#f5f3ff",
-        iconBorder: "#ddd6fe",
+        accent: "#4f46e5",
+        iconBg: "#eef2ff",
+        iconBorder: "#c7d2fe",
     },
 ]
 
@@ -54,17 +54,17 @@ const WhyChooseUs = () => {
         <section id="why-choose-us" className="why" aria-labelledby="why-heading">
             <div className="why-wrapper">
 
-                {}
+             
                 <div className="section-header">
                     <div className="section-pill">
                         <CheckCircle size={12} aria-hidden="true" />
                         Why Choose Us
                     </div>
-                    <h2 id="why-heading">Why Dehradun Trusts<br />Srishti Super Market</h2>
+                    <h2 id="why-heading">Why Dehradun Trusts<br />Super Store</h2>
                     <p>More than a supermarket — we're your neighbourhood partner for fresh, affordable everyday essentials.</p>
                 </div>
 
-                {}
+             
                 <div className="why-grid" role="list" aria-label="Our key features">
                     {features.map((feature) => (
                         <div
@@ -77,18 +77,18 @@ const WhyChooseUs = () => {
                                 "--icon-border": feature.iconBorder,
                             }}
                         >
-                            {}
+                         
                             <div className="why-icon" aria-hidden="true">
                                 {feature.icon}
                             </div>
 
-                            {}
+                         
                             <div className="why-card-body">
                                 <h3>{feature.title}</h3>
                                 <p>{feature.description}</p>
                             </div>
 
-                            {}
+                         
                             <div className="why-stat" aria-label={`${feature.stat} — ${feature.statLabel}`}>
                                 <span className="why-stat-number">{feature.stat}</span>
                                 <span className="why-stat-label">{feature.statLabel}</span>

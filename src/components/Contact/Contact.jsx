@@ -10,8 +10,8 @@ const infoCards = [
     id: "address",
     icon: <MapPin size={17} />,
     label: "Our Address",
-    content: "Chakrata Rd, Akashdeep Colony, Khurbura Mohalla, Dehradun, Uttarakhand 248001",
-    link: "https://maps.google.com/?q=Srishti+Super+Market+Dehradun",
+    content: "47, Opposite PNB, Kaulagarh Road, Kishan Nagar Chowk, Rajender Nagar, Dehradun, Uttarakhand 248001, India",
+    link: 'https://maps.app.goo.gl/acAngt7fbRGTyVxK7',
     linkLabel: "Get Directions →",
     accent: "green",
   },
@@ -19,8 +19,8 @@ const infoCards = [
     id: "phone",
     icon: <Phone size={17} />,
     label: "Call Us",
-    content: "09897774900",
-    link: "tel:09897774900",
+    content: "+91 98974 91520",
+    link: "tel:+91 98974 91520",
     linkLabel: "Tap to Call",
     accent: "orange",
   },
@@ -36,7 +36,7 @@ const infoCards = [
     id: "rating",
     icon: <Star size={17} />,
     label: "Customer Rating",
-    content: "4.1 / 5 from 503 verified reviews",
+    content: "4.0 / 5 from 329 verified reviews",
     accent: "amber",
   },
 ];
@@ -77,7 +77,7 @@ const Contact = () => {
             <div className="contact-info-header">
               <div className="contact-logo-mark" aria-hidden="true">🛒</div>
               <div>
-                <h3>Srishti Super Market</h3>
+                <h3>Super Store</h3>
                 <p className="contact-tagline">
                   Dehradun's trusted neighbourhood supermarket since 2010.
                 </p>

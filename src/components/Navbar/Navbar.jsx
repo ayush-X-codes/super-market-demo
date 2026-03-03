@@ -64,10 +64,10 @@ const Navbar = () => {
     >
       <div className="navbar-wrapper">
         {}
-        <a href="#" className="logo" aria-label="Srishti Super Market – Home">
+        <a href="#" className="logo" aria-label="Super Store – Home">
           <span className="logo-icon" aria-hidden="true">🛒</span>
           <span className="logo-text">
-            Srishti <span className="logo-highlight">Super Market</span>
+            Super <span className="logo-highlight"> Store</span>
           </span>
         </a>
 
@@ -83,9 +83,9 @@ const Navbar = () => {
         {}
         <div className="nav-actions">
           <a
-            href="tel:09897774900"
+            href="tel:09897491520"
             className="btn btn--call"
-            aria-label="Call us at 09897774900"
+            aria-label="Call us at 09897491520"
           >
             <Phone size={15} aria-hidden="true" />
             <span>Call Now</span>
@@ -109,7 +109,6 @@ const Navbar = () => {
         </button>
       </div>
 
-      {}
       <div
         id="mobile-menu"
         ref={menuRef}
@@ -134,10 +133,10 @@ const Navbar = () => {
 
         <div className="mobile-cta-group">
           <a
-            href="tel:09897774900"
+            href="tel:09897491520"
             className="btn btn--call btn--full"
             tabIndex={isOpen ? 0 : -1}
-            aria-label="Call us at 09897774900"
+            aria-label="Call us at 0989777098974915204900"
           >
             <Phone size={15} aria-hidden="true" />
             <span>Call Now</span>
@@ -154,7 +153,6 @@ const Navbar = () => {
         </div>
       </div>
 
-      {}
       {isOpen && (
         <div
           className="mobile-backdrop"

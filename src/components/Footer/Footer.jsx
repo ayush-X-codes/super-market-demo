@@ -20,10 +20,10 @@ const legalLinks = [
 ];
 
 const contactInfo = [
-  { icon: <Phone size={14} />,  label: "09897774900", href: "tel:09897774900",         ariaLabel: "Call us at 09897774900" },
-  { icon: <MapPin size={14} />, label: "Chakrata Rd, Akashdeep Colony, Dehradun 248001", href: "https://maps.google.com/?q=Srishti+Super+Market+Dehradun", ariaLabel: "Open in Google Maps" },
+  { icon: <Phone size={14} />,  label: "09897491520", href: "tel:+919897491520",         ariaLabel: "Call us at 09897491520" },
+  { icon: <MapPin size={14} />, label: "Chakrata Rd, Akashdeep Colony, Dehradun 248001", href: "https://maps.app.goo.gl/acAngt7fbRGTyVxK7", ariaLabel: "Open in Google Maps" },
   { icon: <Clock size={14} />,  label: "Open every day, 8 AM – 9 PM" },
-  { icon: <Star  size={14} />,  label: "4.1 Rating · 500+ Happy Customers" },
+  { icon: <Star  size={14} />,  label: "4.0 Rating · 329+ Happy Customers" },
 ];
 
 const socialLinks = [
@@ -39,17 +39,17 @@ const Footer = () => {
   return (
     <footer className="footer" role="contentinfo">
 
-      {}
+  
       <div className="footer-wrapper">
 
-        {}
+    
         <div className="footer-brand">
           <a href="/" className="footer-logo" aria-label="Srishti Super Market – Home">
             <span className="footer-logo-icon" aria-hidden="true">
               <ShoppingCart size={20} />
             </span>
             <span className="footer-logo-text">
-              Srishti <span className="footer-logo-accent">Super Market</span>
+              Super <span className="footer-logo-accent">Store</span>
             </span>
           </a>
           <p className="footer-brand-desc">
@@ -57,14 +57,14 @@ const Footer = () => {
             Fresh products, affordable prices, same-day delivery.
           </p>
 
-          {}
+      
           <div className="footer-trust-pill" aria-label="Rated 4.1 by 500+ customers">
             <Star size={13} fill="#facc15" stroke="#facc15" aria-hidden="true" />
-            <span><strong>4.1</strong> · 500+ happy customers</span>
+            <span><strong>4.0</strong> · 329+ happy customers</span>
           </div>
         </div>
 
-        {}
+    
         <div className="footer-column">
           <h3 className="footer-col-heading">Quick Links</h3>
           <ul role="list">
@@ -79,7 +79,7 @@ const Footer = () => {
           </ul>
         </div>
 
-        {}
+    
         <div className="footer-column">
           <h3 className="footer-col-heading">Contact Info</h3>
           <ul className="footer-contact-list" role="list">
@@ -96,7 +96,7 @@ const Footer = () => {
           </ul>
         </div>
 
-        {}
+    
         <div className="footer-column">
           <h3 className="footer-col-heading">Follow Us</h3>
           <p className="footer-social-desc">
@@ -121,10 +121,10 @@ const Footer = () => {
 
       </div>
 
-      {}
+  
       <div className="footer-bottom">
         <div className="footer-bottom-inner">
-          <p>© {currentYear} Srishti Super Market. All Rights Reserved.</p>
+          <p>© {currentYear} Super Store. All Rights Reserved.</p>
           <nav aria-label="Legal links">
             <ul className="footer-legal-links" role="list">
               {legalLinks.map(({ label, href }) => (
